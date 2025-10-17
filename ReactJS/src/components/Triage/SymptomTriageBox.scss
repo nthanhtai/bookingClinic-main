@@ -1,0 +1,87 @@
+.triage-box {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.2s ease;
+
+    &:hover {
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .triage-input textarea {
+        width: 100%;
+        min-height: 100px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        padding: 12px 14px;
+        outline: none;
+        font-size: 14px;
+        line-height: 1.5;
+        resize: vertical;
+        transition: border-color 0.2s, box-shadow 0.2s;
+
+        &:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+        }
+    }
+
+    .triage-actions {
+        margin-top: 14px;
+        display: flex;
+        gap: 10px;
+
+        button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: #fff;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.15s;
+
+            &:hover:not([disabled]) {
+                background: linear-gradient(135deg, #1d4ed8, #1e40af);
+                transform: translateY(-1px);
+            }
+
+            &:active:not([disabled]) {
+                transform: translateY(1px);
+            }
+        }
+
+        button[disabled] {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+    }
+
+    .triage-error {
+        margin-top: 10px;
+        color: #dc2626;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .triage-result {
+        margin-top: 16px;
+        background: #f9fafb;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 12px 14px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #111827;
+    }
+
+    .triage-note {
+        margin-top: 6px;
+        font-size: 12px;
+        color: #6b7280;
+        font-style: italic;
+    }
+}

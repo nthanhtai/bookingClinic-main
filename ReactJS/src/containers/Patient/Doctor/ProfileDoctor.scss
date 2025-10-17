@@ -1,0 +1,47 @@
+.profile-detail-container {
+    .intro-doctor {
+        display: flex;
+        align-items: center; // canh giữa theo chiều dọc
+
+        .content-left {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            flex-shrink: 0; // không bị co nhỏ khi container nhỏ
+        }
+
+        .content-right {
+            flex: 1; // chiếm phần còn lại
+            display: flex;
+            flex-direction: column;
+            padding-left: 15px;
+
+            .up {
+                font-weight: 600;
+            }
+
+            .down {
+                text-align: justify;
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        .intro-doctor {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+
+            .content-left {
+                margin-bottom: 10px;
+            }
+
+            .content-right {
+                padding-left: 0;
+            }
+        }
+    }
+}
